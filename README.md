@@ -12,9 +12,7 @@ Build a complete AI-powered desktop assistant named NOVA using Python.
 
 NOVA should act like a personal AI operating system controller capable of understanding natural voice commands and controlling the entire computer.
 
-The system must provide a futuristic AI robot interface, speech recognition, text-to-speech communication, application control, web automation, AI chatbot integration, and complete laptop management through voice.
-
----
+The system must provide a futuristic AI robot interface, speech recognition, text-to-speech communication, application control, web automation, AI chatbot integration, and complete laptop management through voice
 
 # Core Features
 
